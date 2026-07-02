@@ -1,4 +1,4 @@
-# 03 - Agentes Inteligentes 🤖
+# Agentes Inteligentes 🤖
 
 ## Introducción
 

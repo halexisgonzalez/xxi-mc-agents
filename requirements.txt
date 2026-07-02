@@ -1,0 +1,9 @@
+# Dependencias para todos los ejemplos de agentes inteligentes
+numpy>=1.24.0
+matplotlib>=3.7.0
+
+# Dependencias para aprendizaje por refuerzo y Deep RL
+gymnasium>=0.29.0
+stable-baselines3[extra]>=2.2.0
+torch>=2.0.0
+tensorboard>=2.14.0

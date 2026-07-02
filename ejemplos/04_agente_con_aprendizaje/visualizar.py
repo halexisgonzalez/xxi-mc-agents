@@ -251,17 +251,17 @@ def graficar_estadisticas_q_table(agente: AgenteQLearning, guardar: bool = True)
     nombres_acciones = [EntornoGrid.NOMBRES_ACCIONES[a] for a in EntornoGrid.ACCIONES]
     valores_por_accion = [q_por_accion[a] for a in EntornoGrid.ACCIONES]
 
-    bp = ax2.boxplot(valores_por_accion, labels=nombres_acciones, patch_artist=True)
+    bp = ax2.boxplot(valores_por_accion, patch_artist=True)
+    ax2.set_xticklabels(nombres_acciones, rotation=45, ha="right")
 
     # Colorear cajas
     colores = ["lightblue", "lightgreen", "lightyellow", "lightcoral", "plum"]
-    for patch, color in zip(bp["boxes"], colores, strict=False):
+    for patch, color in zip(bp["boxes"], colores):
         patch.set_facecolor(color)
 
     ax2.set_ylabel("Valor Q", fontsize=12)
     ax2.set_title("Valores Q por Acción", fontsize=14, fontweight="bold")
     ax2.grid(True, alpha=0.3, axis="y")
-    ax2.tick_params(axis="x", rotation=45)
 
     plt.tight_layout()
 

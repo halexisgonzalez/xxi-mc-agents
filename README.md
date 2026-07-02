@@ -150,21 +150,4 @@ Cada ejercicio incluye:
 2. **Documenta**: Comenta tu código para entender tu razonamiento
 3. **Compara**: Analiza las diferencias entre tipos de agentes
 4. **Pregunta**: Si algo no queda claro, consulta con el profesor
-
-## Evaluación
-
-Los ejercicios de esta unidad se evaluarán según:
-
-- **Funcionamiento** (40%): ¿El código funciona correctamente?
-- **Implementación** (30%): ¿Está bien estructurado?
-- **Comprensión** (20%): ¿Demuestra entendimiento de conceptos?
-- **Documentación** (10%): ¿Está bien documentado?
-
-## Próximos Pasos
-
-1. Lee y comprende los conceptos en este README
-2. Espera las instrucciones del profesor sobre los ejercicios
-3. Revisa ejemplos de código cuando estén disponibles
-4. Comienza con ejercicios simples antes de avanzar a los complejos
-
 ---
